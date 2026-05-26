@@ -1,0 +1,36 @@
+footer {
+    padding: 2rem 12rem;
+    background-color: rgb(78,190,130);
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    gap: 1rem;
+}
+.contact-div img {
+    width: 30px;
+    color:lightgray;
+    filter: brightness(0) saturate(100%) invert(91%) sepia(0%) saturate(277%) hue-rotate(209deg) brightness(96%) contrast(88%);
+}
+.contact-div {
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    color: lightgray;
+    gap: 0.5rem;
+}
+
+@media screen and (max-width: 1024px) {
+    footer {
+        padding: 2rem 4rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    footer {
+        padding: 1rem;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
